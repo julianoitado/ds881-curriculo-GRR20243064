@@ -1,11 +1,11 @@
 # 📝 Currículo - Projeto TADS (UFPR)
 
-Bem-vindo ao repositório do meu projeto, era pra ser um curriculo, mas eu decidi que gostaria de recomendar coisas! Este projeto foi desenvolvido utilizando HTML, CSS e servido via Vite.
+Bem-vindo ao repositório do meu projeto, era pra ser um curriculo, mas eu decidi que gostaria de recomendar coisas! Este projeto foi desenvolvido utilizando HTML, CSS e servido via Vite, e com ajuda do menino Allan.
 
 ## 🌐 Link em Produção
 
 O projeto conta com uma esteira de CI/CD (GitHub Actions) que realiza o deploy automático.
-**Acesse aqui online:** [COLOQUE_SEU_LINK_DO_GITHUB_PAGES_AQUI]
+**Acesse aqui online:** https://julianoitado.github.io/ds881-curriculo-GRR20243064/
 
 ---
 
@@ -17,9 +17,4 @@ Para facilitar o desenvolvimento, este projeto está configurado com Docker. foi
 
 - Ter o **Docker** e o **Docker Compose V2** instalados na sua máquina.
 
-### Passo a passo para execução
 
-1. Clone este repositório para o seu ambiente local:
-   ```bash
-   git clone []
-   ```
