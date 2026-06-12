@@ -1,0 +1,16 @@
+services:
+  web:
+    # Aponta para o Dockerfile que você acabou de criar
+    build: .
+
+    # Mapeia a porta 8080 do contêiner para a porta 8080 da sua máquina
+    ports:
+      - "8080:8080"
+
+    # Mapeamento de Volumes (Bind Mount):
+    # O "." é a sua pasta local e o "/app" é a pasta dentro do contêiner.
+    volumes:
+      - .:/app
+
+    # Inicia o servidor do Vite com acesso externo
+    command: vite --port 8080 --host 0.0.0.0
