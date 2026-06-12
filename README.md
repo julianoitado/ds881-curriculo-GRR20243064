@@ -1,20 +1,28 @@
-# 📝 Currículo - Projeto TADS (UFPR)
+# 📝 Projeto Currículo - TADS UFPR
 
-Bem-vindo ao repositório do meu projeto, era pra ser um curriculo, mas eu decidi que gostaria de recomendar coisas! Este projeto foi desenvolvido utilizando HTML, CSS e servido via Vite, e com ajuda do menino Allan.
 
-## 🌐 Link em Produção
 
-O projeto conta com uma esteira de CI/CD (GitHub Actions) que realiza o deploy automático.
-**Acesse aqui online:** https://julianoitado.github.io/ds881-curriculo-GRR20243064/
+ Este repositório contém o projeto de um curriculo, mas q decidi colocar sobre mim e coisas que gosto de indicar responsivo desenvolvido com HTML5 e CSS3 e com ajuda do Allan
+pretendo retornar pra mudar algumas coisas, eu poderia ter colocado o link direto dos videos, pois assim a pessoa poderia simplesmente clicar, e o tema ficou muito generico, poderia ser algo voltado a tematica das musicas ou de veleiros.
+
+## 🌐 Link Público em Produção
+
+O projeto está publicado e acessível na internet através do GitHub Pages. Sempre que um novo código é integrado à branch principal, a esteira de CI/CD realiza a atualização automática do site.
+
+🔗 **Acesse o currículo online:** [https://julianoitado.github.io/ds881-curriculo-GRR20243064/](https://julianoitado.github.io/ds881-curriculo-GRR20243064/)
 
 ---
 
-## 🐳 Como executar o ambiente local via Docker
+## 🐳 Execução do Ambiente Local via Docker
 
-Para facilitar o desenvolvimento, este projeto está configurado com Docker. foi utilizado o Mapeamento de Volumes (Bind Mounts) para que o Vite atualize o navegador em tempo real (_Hot Reload_) assim que o código é salvo.
+Para rodar e testar o projeto localmente com espelhamento de arquivos em tempo real (*Hot Reload*), siga as instruções abaixo:
 
 ### Pré-requisitos
+* **Docker** instalado.
+* **Docker Compose V2** instalado (utilizando o comando com espaço `docker compose`).
 
-- Ter o **Docker** e o **Docker Compose V2** instalados na sua máquina.
+### Passo a Passo
 
-
+1. Clone este repositório para o seu ambiente local:
+   ```bash
+   git clone [https://github.com/julianoitado/ds881-curriculo-GRR20243064.git](https://github.com/julianoitado/ds881-curriculo-GRR20243064.git)
